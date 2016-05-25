@@ -2,17 +2,16 @@ Welcome to the flexy-commands wiki!
 
 Table of content:
 
- 1. Getting started
-   1. Downloading from Maven repository
-   2. Using custom permissions providers
-   3. Creating command class
-   4. Declaring command
-   5. Registering command
- 2. Types of user input
-   1. Basic arguments
-   2. Flags
-   3. Optional parameters 
- 3. Distinguished parameters types
- 4. Error handling
- 5. Automated usage generating
-
+ * **[[Getting started]]**
+   * [[Downloading from Maven | Getting started#downloading-from-maven]]
+   * [[Using custom permissions providers | Getting started#custom-permission-providers]]
+   * [[Creating command class | Getting started#creating-command-class]]
+   * [[Declaring command | Getting started#declaring-commands]]
+   * [[Registering command | Getting started#registering-command]]
+ * Types of user input
+   * Basic arguments
+   * Flags
+   * Optional parameters 
+ * Distinguished parameters types
+ * Error handling
+ * Automated usage generating
