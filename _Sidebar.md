@@ -1,0 +1,7 @@
+# Table of Contents
+ * **[[Getting started]]**
+   * [[Downloading from Maven | Getting started#downloading-from-maven]]
+   * [[Using custom permissions providers | Getting started#custom-permission-providers]]
+   * [[Creating command class | Getting started#creating-command-class]]
+   * [[Declaring command | Getting started#declaring-commands]]
+   * [[Registering command | Getting started#registering-command]]
