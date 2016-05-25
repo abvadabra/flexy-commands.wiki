@@ -8,6 +8,7 @@ Table of Contents:
    * [[Creating command class | Getting started#creating-command-class]]
    * [[Declaring command | Getting started#declaring-commands]]
    * [[Registering command | Getting started#registering-command]]
+ * More about @Command annotation
  * Types of user input
    * Basic arguments
    * Flags
