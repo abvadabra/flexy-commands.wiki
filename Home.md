@@ -1,6 +1,6 @@
 Welcome to the flexy-commands wiki!
 
-Table of content:
+Table of Contents:
 
  * **[[Getting started]]**
    * [[Downloading from Maven | Getting started#downloading-from-maven]]
