@@ -46,7 +46,7 @@ Flexy Commands supports permission management from different sources. By default
 
 Note that in order to use Sponge permissions you should have Sponge mod installed. If you want to use Bukkit permissions you should have [`forge-vault`](https://github.com/FRedEnergy/forge-vault) installed.
 
-If you want to make your own permission provider you can do it by implementing `IPermissionProvider` and using `FlexyCommand#setProvider` static setter to install it globally
+If you want to make your own permission provider you can do it by implementing `IPermissionProvider` and using `CommandBackend#setProvider` static setter to install it globally
 
 #### Creating command class
 
