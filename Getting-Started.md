@@ -90,7 +90,7 @@ Now we can finally do something with our command. Let's print `Hello <var>` back
 ```
 @Command("{var}")
 public void hello(ICommandSender sender, @Arg("var") String varInput){
-    sender.addChatMessage(new TextComponentString("Hello " + varInput + "!");
+    sender.addChatMessage(new TextComponentString("Hello " + varInput + "!"));
 }
 ```
 
