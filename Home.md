@@ -9,6 +9,7 @@ Table of Contents:
    * [[Declaring command | Getting started#declaring-commands]]
    * [[Registering command | Getting started#registering-command]]
  * [[More about @Command annotation | Command-annotation]]
+ * [[Template of the command | command-template]]
  * Types of user input
    * Basic arguments
    * Flags
