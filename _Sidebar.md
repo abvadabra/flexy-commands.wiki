@@ -5,3 +5,4 @@
    * [[Creating command class | Getting started#creating-command-class]]
    * [[Declaring command | Getting started#declaring-commands]]
    * [[Registering command | Getting started#registering-command]]
+ * **[[Command Annotationn]]**
