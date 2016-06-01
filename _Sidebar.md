@@ -6,3 +6,4 @@
    * [[Declaring command | Getting started#declaring-commands]]
    * [[Registering command | Getting started#registering-command]]
  * **[[Command Annotation]]**
+ * **[[Command Template]]**
