@@ -10,10 +10,9 @@ Table of Contents:
    * [[Registering command | Getting started#registering-command]]
  * [[More about @Command annotation | Command-annotation]]
  * [[Template of the command | command-template]]
- * Types of user input
-   * Basic arguments
-   * Flags
-   * Optional parameters 
- * Distinguished parameters types
+ * [[Types of user input]]
+   * [[Basic arguments | Types of user input#basic-arguments-or-variables ]]
+   * [[Flags | Types of user input#flags]]
+   * [[Optional parameters | Types of user input#optional-named-parameters]]
  * Error handling
  * Automated usage generating
