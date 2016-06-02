@@ -7,7 +7,7 @@
    * [[Registering command | Getting started#registering-command]]
  * **[[Command Annotation]]**
  * **[[Command Template]]**
- * [[Types of user input]]
+ * **[[Types of user input]]**
    * [[Basic arguments | Types of user input#basic-arguments-or-variables ]]
    * [[Flags | Types of user input#flags]]
    * [[Optional parameters | Types of user input#optional-named-parameters]]
