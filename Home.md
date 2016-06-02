@@ -15,4 +15,4 @@ Table of Contents:
    * [[Flags | Types of user input#flags]]
    * [[Optional parameters | Types of user input#optional-named-parameters]]
  * [[Error handling]]
- * Automated usage generating
+ * [[Automated command usage output]]
