@@ -29,3 +29,23 @@ public void command(@Flag("-x") boolean xFlag){ //xFlag will be set to true only
     //implementation omitted                    //like that /"<command-name> -x"
 }
 ```
+
+### Optional named parameters
+These are the parameters are not necessary but can be provided by using such syntax `<parameter name> <parameter value>`.
+Optional parameters are defined by adding a parameter with annotation `@Par("<parameter name>)"`.
+
+Although `@Par` annotation supports all basic types (primitives and String) it is recommended to use [Optional](https://google.github.io/guava/releases/19.0/api/docs/com/google/common/base/Optional.html) from Guava.
+
+When you're using Optional there is a little problem with types because we can not use generic type of Optional (it's erased during compilation, remember?), in that case you can define type with `type` property of `@Par` annotation.
+By default String type will be supplied or null if no parameter is presented in arguments.
+
+Example usage:
+```
+@Command
+public void command(@Par(value = "--p", type = int.class) Optional<Integer> xPar){
+                    //Optional parameter with name "--p" and integer type
+
+    //implementation ommitted.
+}
+
+```
